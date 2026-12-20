@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**andrehkhouri333/andrehkhouri333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Andreh Khouri
 
-Here are some ideas to get you started:
+I'm a fifth-year Computer Engineering student at An-Najah National University, interested in artificial intelligence, hardware engineering, and hardware verification.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on practical engineering projects, exploring new technologies, and developing my technical skills.
+
+## Technical Skills
+
+- Programming: C++, Java, JavaScript, SQL
+- Hardware Verification: SystemVerilog, Testbenches
+- Web Development: HTML, CSS, React, Spring Boot, REST APIs
+- Databases: PostgreSQL
+- Tools: Git, GitHub, Linux
+
+## Projects
+
+- **APEX Robot Control** — Robotic control system.
+- **HumanLab** — Cybersecurity training platform (Graduation Project).
+- **Qaryati** — Palestinian village documentation platform.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/andrehkhouri)
