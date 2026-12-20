@@ -16,7 +16,7 @@ I enjoy working on practical engineering projects, exploring new technologies, a
 ## Projects
 
 - **[PaintME Rover](https://github.com/andrehkhouri333/paintme-rover)** — Mobile robotic painting and automatic color-mixing system (Hardware Graduation Project).
-- **HumanLab** — Cybersecurity training platform (Graduation Project).
+- **HumanLab** — An interactive cybersecurity training platform focused on hands-on labs and practical learning (Graduation Project — In Progress).
 - **[Qaryati](https://github.com/Abdallah-Jibril/Qaryati_API)** — Palestinian village documentation platform. Contributed to backend development and editorial workflows using Java, Spring Boot, PostgreSQL, and REST APIs.
 
 ## Contact
