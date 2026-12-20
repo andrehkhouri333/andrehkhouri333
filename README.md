@@ -15,7 +15,7 @@ I enjoy working on practical engineering projects, exploring new technologies, a
 
 ## Projects
 
-- **APEX Robot Control** — Robotic control system.
+- **[PaintME Rover](https://github.com/andrehkhouri333/paintme-rover)** — Mobile robotic painting and automatic color-mixing system (Hardware Graduation Project).
 - **HumanLab** — Cybersecurity training platform (Graduation Project).
 - **Qaryati** — Palestinian village documentation platform.
 
