@@ -20,6 +20,7 @@ I enjoy working on practical engineering projects, exploring new technologies, a
 - **HumanLab** — An interactive cybersecurity training platform focused on hands-on labs and practical learning (Graduation Project — In Progress).
 - **[Qaryati](https://github.com/Abdallah-Jibril/Qaryati_API)** — Palestinian village documentation platform. Contributed to backend development and editorial workflows using Java, Spring Boot, PostgreSQL, and REST APIs.
 -  **[Paradise Resort](https://github.com/andrehkhouri333/paradise-resort)** — Desktop resort management system developed collaboratively using Java Swing, PostgreSQL, JDBC, and JasperReports, featuring relational database design, reservation management, and invoicing.
+-  **[Golden Health GYM](https://github.com/andrehkhouri333/golden-health-gym)** — A full-stack fitness and e-commerce web application featuring member accounts, product management, shopping carts, and an administrative dashboard. Built collaboratively using PHP, MySQL, JavaScript, HTML, and CSS.
 
 ## Contact
 
